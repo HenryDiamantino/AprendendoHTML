@@ -1,0 +1,26 @@
+body {
+    background-color: rgb(114, 0, 201);
+    width: 98.7vw;
+    height: 97.5vh;
+    border: 3px;
+    border-style: solid;
+}
+
+header {
+    background-color: rgb(0, 200, 255);
+    width: 98.7vw;
+    height: 200px;
+    border: 3px;
+    border-style: solid;
+}
+
+nav {
+    width: 15.7vw;
+    height: 50px;
+    border: 3px;
+    border-style: solid;
+    background-color: rgb(0, 74, 49);
+    margin-left: 80vw;
+    margin-top: 70px;
+    text-align: center;
+}
