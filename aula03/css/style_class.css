@@ -1,0 +1,30 @@
+body {
+    width: 97.5vw;
+    height: 97vh;
+    min-height: 5vh;
+    margin: 0%;
+    padding: 0%;
+}
+
+.container {
+    width: 100vw;
+    height: 100vh;
+    background-color: azure;
+    margin: 0%;
+    padding: 0%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+}
+
+.amarelinha {
+    width: 30vw;
+    height: 30vh;
+    background-color: rgb(255, 242, 0);
+    margin: 0%;
+    padding: 0%;
+    border: 1px solid;
+    border-radius: 50%;
+}
